@@ -1,4 +1,4 @@
-/** Nav: turns solid once scrolled, and highlights the section in view. */
+/** Nav: turns solid once scrolled. */
 export function initNav(): void {
   const nav = document.querySelector<HTMLElement>('.nav');
   if (nav) {
@@ -8,20 +8,6 @@ export function initNav(): void {
     update();
     window.addEventListener('scroll', update, { passive: true });
   }
-
-  const links = [...document.querySelectorAll<HTMLAnchorElement>('.nav-links a')];
-  const observer = new IntersectionObserver(
-    (entries) => {
-      for (const entry of entries) {
-        if (!entry.isIntersecting) continue;
-        for (const link of links) {
-          link.classList.toggle('active', link.getAttribute('href') === `#${entry.target.id}`);
-        }
-      }
-    },
-    { rootMargin: '-45% 0px -50% 0px' },
-  );
-  document.querySelectorAll('main section[id]').forEach((s) => observer.observe(s));
 }
 
 /** Fade content up as it enters the viewport; groups with several items are staggered. */

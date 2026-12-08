@@ -10,10 +10,6 @@ const FR: Record<string, string> = {
   'meta.description':
     "Hatim Kadiri, étudiant en génie logiciel (Co-op) à l'Université Concordia, qui conçoit des outils d'apprentissage automatique et d'optimisation.",
 
-  'nav.experience': 'Expérience',
-  'nav.projects': 'Projets',
-  'nav.skills': 'Compétences',
-  'nav.contact': 'Contact',
   'nav.resume': 'CV',
   'resume.href': './Hatim_Kadiri_CV.pdf',
 
