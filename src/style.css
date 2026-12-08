@@ -521,11 +521,13 @@ ul { list-style: none; margin: 0; padding: 0; }
 
 .project-card > * { position: relative; }
 
-/* SKILLS */
+/* SKILLS
+   6 chip columns above 2 certificate columns with the same gap, so every 3 chips line up
+   exactly with one certificate card (3 over 1 on phones). */
 .skill-groups {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
 }
 
 .skill-group h3 {
@@ -539,17 +541,19 @@ ul { list-style: none; margin: 0; padding: 0; }
 }
 
 .skills-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 10px;
 }
 
 .skills-list li {
-  padding: 7px 14px;
+  padding: 10px 8px;
   border: 1px solid var(--border);
-  border-radius: 999px;
+  border-radius: 10px;
   background: rgba(255, 255, 255, 0.015);
-  font-size: 13.5px;
+  font-family: var(--font-heading);
+  font-size: 14px;
+  text-align: center;
   color: var(--text-dim);
   transition:
     transform 0.5s var(--ease),
@@ -563,6 +567,92 @@ ul { list-style: none; margin: 0; padding: 0; }
   background: var(--accent-soft);
   color: var(--accent);
   transform: translateY(-2px);
+}
+
+.cert-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.cert-list li { display: flex; }
+
+.cert-card {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 6px;
+  min-height: 84px;
+  padding: 16px 44px 16px 18px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--bg-card);
+  overflow: hidden;
+  transition:
+    transform 0.5s var(--ease),
+    border-color 0.5s var(--ease),
+    background 0.5s var(--ease);
+}
+
+/* Same cursor spotlight as the experience and project cards */
+.cert-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    260px circle at var(--mx, 50%) var(--my, 0%),
+    rgba(94, 234, 212, 0.07),
+    transparent 45%
+  );
+  opacity: 0;
+  transition: opacity 0.6s var(--ease-soft);
+}
+
+.cert-name {
+  font-family: var(--font-heading);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--text);
+  transition: color 0.5s var(--ease-soft);
+}
+
+.cert-meta {
+  font-size: 12.5px;
+  color: var(--text-faint);
+}
+
+.cert-arrow {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: var(--text-faint);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform 0.5s var(--ease), stroke 0.5s var(--ease);
+}
+
+.cert-card:hover,
+.cert-card:focus-visible {
+  transform: translateY(-2px);
+  background: var(--bg-card-hover);
+  border-color: rgba(94, 234, 212, 0.45);
+}
+
+.cert-card:hover::before { opacity: 1; }
+.cert-card:hover .cert-name,
+.cert-card:focus-visible .cert-name { color: var(--accent); }
+.cert-card:hover .cert-arrow,
+.cert-card:focus-visible .cert-arrow {
+  stroke: var(--accent);
+  transform: translate(2px, -2px);
 }
 
 /* CONTACT */
@@ -618,6 +708,8 @@ ul { list-style: none; margin: 0; padding: 0; }
   .section { padding: 60px 20px; }
   .exp-card { padding: 18px; gap: 14px; }
   .exp-head { flex-direction: column; gap: 2px; }
+  .skills-list { grid-template-columns: repeat(3, 1fr); }
+  .cert-list { grid-template-columns: 1fr; }
 }
 
 /* Narrow phones: keep the nav on one line */

@@ -32,6 +32,7 @@ const FR: Record<string, string> = {
   'skills.title': 'Compétences.',
   'skills.programming': 'Programmation',
   'skills.certifications': 'Certifications',
+  'skills.cert.meta': 'Udemy · oct. 2026',
 
   'contact.title': 'Me contacter.',
   'contact.email': 'Courriel',

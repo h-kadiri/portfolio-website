@@ -61,7 +61,7 @@ export function initReveal(): void {
 
 /** Cards: soft spotlight that follows the cursor. */
 export function initCardSpotlight(): void {
-  document.querySelectorAll<HTMLElement>('.exp-card, .project-card').forEach((card) => {
+  document.querySelectorAll<HTMLElement>('.exp-card, .project-card, .cert-card').forEach((card) => {
     card.addEventListener('pointermove', (e) => {
       const rect = card.getBoundingClientRect();
       card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
