@@ -22,6 +22,7 @@
 
 html {
   scroll-behavior: smooth;
+  background: var(--bg);
   scroll-padding-top: var(--nav-height);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -30,25 +31,107 @@ html {
 
 body {
   margin: 0;
-  background: var(--bg);
   color: var(--text);
   font-family: var(--font-body);
   line-height: 1.6;
   overflow-x: hidden;
 }
 
-/* Ambient glow + subtle grain so the black has depth */
-body::before {
-  content: "";
+/* SMOOTH SCROLL (Lenis) — native smooth scroll would fight it */
+html.lenis,
+html.lenis body { height: auto; }
+html.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: clip; }
+.lenis.lenis-smooth iframe { pointer-events: none; }
+
+/* ANIMATED BACKGROUND
+   --px/--py: pointer position (-1..1), --sy: scroll progress through the first screen (0..1).
+   Both are set from src/background.ts; the slow drift is pure CSS. */
+.bg {
+  --px: 0;
+  --py: 0;
+  --sy: 0;
   position: fixed;
   inset: 0;
   z-index: -2;
+  overflow: hidden;
   pointer-events: none;
-  background:
-    radial-gradient(900px 600px at 15% -10%, rgba(94, 234, 212, 0.06), transparent 60%),
-    radial-gradient(700px 500px at 100% 30%, rgba(120, 119, 198, 0.05), transparent 60%);
 }
 
+.bg-orb {
+  position: absolute;
+  border-radius: 50%;
+  will-change: transform, translate;
+}
+
+.bg-orb--1 {
+  width: 900px;
+  height: 900px;
+  top: -420px;
+  left: -260px;
+  background: radial-gradient(closest-side, rgba(94, 234, 212, 0.11), transparent);
+  translate: calc(var(--px) * 40px) calc(var(--py) * 30px + var(--sy) * -120px);
+  animation: drift-1 28s ease-in-out infinite alternate;
+}
+
+.bg-orb--2 {
+  width: 760px;
+  height: 760px;
+  top: 10vh;
+  right: -320px;
+  background: radial-gradient(closest-side, rgba(129, 120, 230, 0.09), transparent);
+  translate: calc(var(--px) * -55px) calc(var(--py) * -40px + var(--sy) * -220px);
+  animation: drift-2 34s ease-in-out infinite alternate;
+}
+
+.bg-orb--3 {
+  width: 680px;
+  height: 680px;
+  bottom: -380px;
+  left: 25%;
+  background: radial-gradient(closest-side, rgba(56, 130, 246, 0.07), transparent);
+  translate: calc(var(--px) * 30px) calc(var(--py) * 50px + var(--sy) * -80px);
+  animation: drift-3 40s ease-in-out infinite alternate;
+}
+
+@keyframes drift-1 {
+  0%   { transform: translate(0, 0) scale(1); }
+  50%  { transform: translate(140px, 90px) scale(1.12); }
+  100% { transform: translate(60px, 180px) scale(0.95); }
+}
+
+@keyframes drift-2 {
+  0%   { transform: translate(0, 0) scale(1); }
+  50%  { transform: translate(-160px, 120px) scale(0.92); }
+  100% { transform: translate(-60px, -80px) scale(1.1); }
+}
+
+@keyframes drift-3 {
+  0%   { transform: translate(0, 0) scale(1); }
+  50%  { transform: translate(120px, -140px) scale(1.15); }
+  100% { transform: translate(-140px, -60px) scale(1); }
+}
+
+/* Faint grid behind the hero: fades toward the edges and out as you scroll */
+.bg-grid {
+  position: absolute;
+  inset: -64px;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+  -webkit-mask-image: radial-gradient(ellipse 70% 55% at 50% 30%, #000 20%, transparent 75%);
+  mask-image: radial-gradient(ellipse 70% 55% at 50% 30%, #000 20%, transparent 75%);
+  opacity: calc(1 - var(--sy));
+  translate: calc(var(--px) * -10px) calc(var(--py) * -10px + var(--sy) * -60px);
+  animation: grid-pan 24s linear infinite;
+}
+
+@keyframes grid-pan {
+  to { transform: translate(64px, 64px); }
+}
+
+/* Film grain so the black has depth */
 body::after {
   content: "";
   position: fixed;
@@ -76,6 +159,8 @@ a:focus-visible {
 }
 
 h1, h2, h3, p { margin: 0; }
+
+ul { list-style: none; margin: 0; padding: 0; }
 
 .section {
   max-width: var(--max-width);
@@ -228,13 +313,13 @@ h1, h2, h3, p { margin: 0; }
   color: transparent;
 }
 
-.hero-tagline {
-  margin-top: 14px;
-  font-size: 18px;
+.hero-bio {
+  margin-top: 20px;
+  max-width: 480px;
+  font-size: 15.5px;
+  line-height: 1.7;
   color: var(--text-dim);
 }
-
-.hero-tagline span { color: var(--accent); }
 
 .photo-frame {
   flex-shrink: 0;
@@ -392,6 +477,14 @@ h1, h2, h3, p { margin: 0; }
   color: var(--text-dim);
 }
 
+.exp-desc,
+.project-desc {
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-dim);
+}
+
 .exp-tags,
 .project-tags {
   margin-top: 10px;
@@ -409,10 +502,60 @@ h1, h2, h3, p { margin: 0; }
 }
 
 .project-card {
+  display: flex;
+  flex-direction: column;
   padding: 22px;
 }
 
+.project-desc { flex-grow: 1; }
+
+.project-tags { margin-top: 16px; }
+
 .project-card > * { position: relative; }
+
+/* SKILLS */
+.skill-groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 28px;
+}
+
+.skill-group h3 {
+  font-family: var(--font-heading);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+  margin-bottom: 14px;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skills-list li {
+  padding: 7px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.015);
+  font-size: 13.5px;
+  color: var(--text-dim);
+  transition:
+    transform 0.5s var(--ease),
+    border-color 0.5s var(--ease),
+    color 0.5s var(--ease),
+    background 0.5s var(--ease);
+}
+
+.skills-list li:hover {
+  border-color: rgba(94, 234, 212, 0.45);
+  background: var(--accent-soft);
+  color: var(--accent);
+  transform: translateY(-2px);
+}
 
 /* CONTACT */
 .contact { padding-bottom: 100px; }
@@ -459,8 +602,9 @@ h1, h2, h3, p { margin: 0; }
 /* RESPONSIVE */
 @media (max-width: 640px) {
   :root { --nav-height: 60px; }
-  .nav-links { gap: 14px; font-size: 13px; }
-  .nav-links .nav-cta { padding: 5px 12px; }
+  .nav-inner { padding: 0 16px; gap: 16px; }
+  .nav-links { gap: 12px; font-size: 12.5px; }
+  .nav-links .nav-cta { padding: 5px 11px; }
   .hero { flex-direction: column-reverse; align-items: flex-start; padding: 80px 20px 40px; gap: 28px; }
   .photo-frame { width: 96px; height: 96px; font-size: 24px; }
   .section { padding: 60px 20px; }
@@ -478,4 +622,6 @@ h1, h2, h3, p { margin: 0; }
     transition-delay: 0s !important;
   }
   .reveal { opacity: 1; transform: none; }
+  /* Infinite loops would flicker at 0.01ms, so stop them outright */
+  .bg-orb, .bg-grid { animation: none !important; }
 }
