@@ -26,8 +26,11 @@ const FR: Record<string, string> = {
   'exp.irimas.tags': 'Python · Apprentissage automatique · Métaheuristiques · PHP',
 
   'projects.title': 'Projets.',
-  'projects.foams.tags': 'Python · Apprentissage automatique',
-  'projects.de.tags': 'Python · Métaheuristiques · Visualisation de données',
+  'projects.tag.ml': 'Apprentissage automatique',
+  'projects.tag.meta': 'Métaheuristiques',
+  'projects.tag.viz': 'Visualisation de données',
+
+  'projects.private': 'Privé',
 
   'skills.title': 'Compétences.',
   'skills.programming': 'Programmation',

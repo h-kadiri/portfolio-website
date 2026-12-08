@@ -497,8 +497,7 @@ ul { list-style: none; margin: 0; padding: 0; }
   color: var(--text-dim);
 }
 
-.exp-tags,
-.project-tags {
+.exp-tags {
   margin-top: 10px;
   font-size: 12.5px;
   color: var(--text-faint);
@@ -509,17 +508,195 @@ ul { list-style: none; margin: 0; padding: 0; }
 /* PROJECTS */
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
 }
 
 .project-card {
   display: flex;
   flex-direction: column;
-  padding: 22px;
+  border-radius: 16px;
 }
 
 .project-card > * { position: relative; }
+
+/* Illustration panel */
+.project-visual {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border);
+  background:
+    radial-gradient(120% 90% at 50% 0%, rgba(94, 234, 212, 0.06), transparent 60%),
+    linear-gradient(180deg, #0c0f14, #090b0f);
+}
+
+/* Dotted backdrop + bottom fade into the card */
+.project-visual::before,
+.project-visual::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.project-visual::before {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 16px 16px;
+  -webkit-mask-image: radial-gradient(ellipse 80% 80% at 50% 40%, #000 30%, transparent 80%);
+  mask-image: radial-gradient(ellipse 80% 80% at 50% 40%, #000 30%, transparent 80%);
+}
+
+.project-visual::after {
+  background: linear-gradient(180deg, transparent 60%, rgba(9, 11, 15, 0.85));
+}
+
+.project-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transition: transform 1.2s var(--ease), opacity 0.8s var(--ease);
+  opacity: 0.85;
+}
+
+.project-card:hover .project-art {
+  transform: scale(1.045);
+  opacity: 1;
+}
+
+/* Predict Foams */
+.pv-bubble {
+  fill: url(#pv-bubble-fill);
+  stroke: rgba(94, 234, 212, 0.38);
+  stroke-width: 1;
+}
+
+.pv-shine { fill: rgba(255, 255, 255, 0.35); }
+
+.pv-rise {
+  fill: none;
+  stroke: rgba(94, 234, 212, 0.55);
+  stroke-width: 1;
+  animation: pv-rise 7s linear infinite;
+}
+
+@keyframes pv-rise {
+  0%   { transform: translateY(0);      opacity: 0; }
+  15%  { opacity: 1; }
+  100% { transform: translateY(-150px); opacity: 0; }
+}
+
+/* Metaheuristic Demo */
+.pv-contour {
+  fill: none;
+  stroke: rgba(129, 140, 248, calc(0.42 - var(--i) * 0.045));
+  stroke-width: 1;
+}
+
+.pv-particle {
+  fill: #a5b4fc;
+  animation: pv-converge 6.3s var(--ease) infinite;
+}
+
+@keyframes pv-converge {
+  0%   { transform: translate(var(--x), var(--y)); opacity: 0; }
+  12%  { opacity: 0.9; }
+  75%  { transform: translate(0, 0); opacity: 0.9; }
+  100% { transform: translate(0, 0); opacity: 0; }
+}
+
+.pv-min-glow {
+  fill: rgba(94, 234, 212, 0.14);
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: pv-pulse 3s ease-in-out infinite;
+}
+
+.pv-min-dot { fill: var(--accent); }
+
+.pv-min-cross {
+  stroke: rgba(94, 234, 212, 0.6);
+  stroke-width: 1;
+  stroke-linecap: round;
+}
+
+@keyframes pv-pulse {
+  0%, 100% { transform: scale(1);   opacity: 0.7; }
+  50%      { transform: scale(1.6); opacity: 0.2; }
+}
+
+/* Card text */
+.project-body {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: baseline;
+  column-gap: 12px;
+  padding: 18px 22px 22px;
+}
+
+.project-index {
+  font-family: var(--font-heading);
+  font-size: 12px;
+  color: var(--text-faint);
+  font-variant-numeric: tabular-nums;
+  transition: color 0.5s var(--ease-soft);
+}
+
+.project-card:hover .project-index { color: var(--accent); }
+
+.project-card h3 { font-size: 19px; letter-spacing: -0.01em; padding-right: 24px; }
+
+/* "Opens on GitHub" arrow, top-right of the card text */
+.project-arrow {
+  position: absolute;
+  top: 22px;
+  right: 22px;
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: var(--text-faint);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform 0.5s var(--ease), stroke 0.5s var(--ease);
+}
+
+/* Badge for a project whose repo is private (card isn't a link) */
+.project-private {
+  position: absolute;
+  top: 20px;
+  right: 22px;
+  padding: 2px 9px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 11.5px;
+  color: var(--text-faint);
+}
+
+.project-card:hover .project-arrow,
+.project-card:focus-visible .project-arrow {
+  stroke: var(--accent);
+  transform: translate(2px, -2px);
+}
+
+.project-chips {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 14px;
+}
+
+.project-chips li {
+  padding: 3px 10px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.02);
+  font-family: var(--font-heading);
+  font-size: 12px;
+  color: var(--text-dim);
+}
 
 /* SKILLS
    6 chip columns above 2 certificate columns with the same gap, so every 3 chips line up
@@ -731,5 +908,11 @@ ul { list-style: none; margin: 0; padding: 0; }
   }
   .reveal { opacity: 1; transform: none; }
   /* Infinite loops would flicker at 0.01ms, so stop them outright */
-  .bg-orb, .bg-grid { animation: none !important; }
+  .bg-orb, .bg-grid,
+  .pv-rise, .pv-particle, .pv-min-glow { animation: none !important; }
+  .pv-rise { opacity: 0; }
+  .pv-particle {
+    transform: translate(calc(var(--x) * 0.4), calc(var(--y) * 0.4));
+    opacity: 0.8;
+  }
 }
