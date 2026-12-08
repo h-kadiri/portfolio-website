@@ -477,7 +477,6 @@ ul { list-style: none; margin: 0; padding: 0; }
   color: var(--text-dim);
 }
 
-.exp-desc,
 .project-desc {
   margin-top: 10px;
   font-size: 14px;
@@ -614,7 +613,6 @@ ul { list-style: none; margin: 0; padding: 0; }
 
 /* Narrow phones: keep the nav on one line */
 @media (max-width: 440px) {
-  .nav-links a[href="#education"],
   .nav-links a[href="#skills"] { display: none; }
 }
 
