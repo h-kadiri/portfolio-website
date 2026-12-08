@@ -32,6 +32,23 @@ const FR: Record<string, string> = {
 
   'projects.private': 'Privé',
 
+  'dialog.close': 'Fermer',
+  'foams.kicker': 'IRIMAS · Université de Haute-Alsace · 2026',
+  'foams.intro':
+    "Une application web qui aide les chimistes à concevoir des mousses rigides de polyuréthane. On saisit la formulation d'une mousse, et des modèles d'apprentissage automatique prédisent sa densité, sa résistance en compression et sa conductivité thermique avant même de la fabriquer en laboratoire.",
+  'foams.f1.title': 'Prédire',
+  'foams.f1.text':
+    'Choisir un algorithme ou les comparer tous (scikit-learn, XGBoost, CatBoost), et situer le résultat parmi les mousses publiées.',
+  'foams.f2.title': 'Suivre les essais',
+  'foams.f2.text':
+    "Chaque formulation est enregistrée avec son statut au laboratoire, et l'historique des prédictions s'exporte en PDF.",
+  'foams.f3.title': 'Vos propres données',
+  'foams.f3.text':
+    "Créer ou importer une base de mousses, la vérifier, puis entraîner et utiliser ses propres modèles.",
+  'foams.f4.title': 'Bilingue',
+  'foams.f4.text': "Toute l'interface fonctionne en français et en anglais.",
+  'foams.note': "Le code est privé : il a été conçu pour un laboratoire de recherche.",
+
   'skills.title': 'Compétences.',
   'skills.programming': 'Programmation',
   'skills.certifications': 'Certifications',

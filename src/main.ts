@@ -2,6 +2,7 @@ import { initSmoothScroll } from './smooth-scroll';
 import { initBackground } from './background';
 import { initNav, initReveal, initCardSpotlight } from './ui';
 import { initI18n } from './i18n';
+import { initProjectDialogs } from './dialog';
 
 initI18n();
 
@@ -12,3 +13,4 @@ initBackground({ lenis, reducedMotion: prefersReducedMotion });
 initNav();
 if (!prefersReducedMotion) initReveal();
 initCardSpotlight();
+initProjectDialogs(lenis);

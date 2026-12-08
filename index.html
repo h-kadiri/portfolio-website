@@ -71,7 +71,7 @@
     <h2 class="section-title" data-i18n="projects.title">Projects.</h2>
     <div class="project-grid">
 
-      <article class="project-card">
+      <a class="project-card" href="#" role="button" aria-haspopup="dialog" data-dialog="foams-dialog">
         <div class="project-visual project-visual--foams">
           <svg class="project-art" viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
             <defs>
@@ -139,7 +139,7 @@
             <li data-i18n="projects.tag.ml">Machine Learning</li>
           </ul>
         </div>
-      </article>
+      </a>
 
       <a class="project-card" href="https://github.com/h-kadiri/Metaheuristic-Demo-Py" target="_blank" rel="noopener">
         <div class="project-visual project-visual--de">
@@ -249,6 +249,32 @@
       <a href="mailto:ha_kad@live.concordia.ca" data-i18n="contact.email">Email</a>
     </div>
   </section>
+  <dialog id="foams-dialog" class="project-dialog" aria-labelledby="foams-dialog-title" data-lenis-prevent>
+    <div class="dialog-inner">
+      <button type="button" class="dialog-close">
+        <span class="sr-only" data-i18n="dialog.close">Close</span>
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>
+      </button>
+      <p class="dialog-kicker" data-i18n="foams.kicker">IRIMAS · Université de Haute-Alsace · 2026</p>
+      <h3 id="foams-dialog-title">Predict Foams</h3>
+      <p class="dialog-intro" data-i18n="foams.intro">A web app that helps chemists design rigid polyurethane foams. You enter a foam's formulation, and machine learning models predict its density, compressive strength and thermal conductivity before it is made in the lab.</p>
+      <ul class="dialog-features">
+        <li><strong data-i18n="foams.f1.title">Predict</strong> <span data-i18n="foams.f1.text">Pick one algorithm or compare them all (scikit-learn, XGBoost, CatBoost), and see the result next to published foams.</span></li>
+        <li><strong data-i18n="foams.f2.title">Track experiments</strong> <span data-i18n="foams.f2.text">Every formulation is saved with its lab status, and the prediction history exports to PDF.</span></li>
+        <li><strong data-i18n="foams.f3.title">Your own data</strong> <span data-i18n="foams.f3.text">Create or import a foam database, check it for errors, then train and use your own models.</span></li>
+        <li><strong data-i18n="foams.f4.title">Bilingual</strong> <span data-i18n="foams.f4.text">The whole interface works in French and English.</span></li>
+      </ul>
+      <ul class="project-chips">
+        <li>Python</li>
+        <li>Streamlit</li>
+        <li>scikit-learn</li>
+        <li>XGBoost</li>
+        <li>CatBoost</li>
+        <li>pandas</li>
+      </ul>
+      <p class="dialog-note" data-i18n="foams.note">The code is private: it was built for a research lab.</p>
+    </div>
+  </dialog>
 </main>
 
 <footer class="footer">
