@@ -35,7 +35,6 @@ const FR: Record<string, string> = {
 
   'contact.title': 'Me contacter.',
   'contact.email': 'Courriel',
-  'contact.resume': 'CV (PDF)',
 };
 
 const STORAGE_KEY = 'lang';
