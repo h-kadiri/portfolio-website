@@ -26,23 +26,12 @@ const FR: Record<string, string> = {
   'exp.irimas.tags': 'Python · Apprentissage automatique · Métaheuristiques · PHP',
 
   'projects.title': 'Projets.',
-  'projects.foams.desc':
-    "Permet aux chimistes de tester des formulations avant la synthèse en laboratoire, de suivre les expériences par rapport aux résultats mesurés et d'entraîner environ 40 modèles d'apprentissage automatique sur leurs propres données.",
   'projects.foams.tags': 'Python · Apprentissage automatique',
-  'projects.de.desc':
-    "Application interactive d'évolution différentielle qui minimise les fonctions Sphere, Rastrigin et Ackley, avec des vues 2D et 3D et des graphiques de convergence.",
   'projects.de.tags': 'Python · Métaheuristiques · Visualisation de données',
-  'projects.site.name': 'Ce portfolio',
-  'projects.site.desc':
-    'Le site que vous consultez : défilement fluide, arrière-plan animé et apparitions au défilement, compilé et déployé avec GitHub Actions.',
 
   'skills.title': 'Compétences.',
   'skills.programming': 'Programmation',
-  'skills.tools': 'Outils',
   'skills.certifications': 'Certifications',
-  'skills.languages': 'Langues',
-  'skills.french': 'Français (courant)',
-  'skills.english': 'Anglais (courant)',
 
   'contact.title': 'Me contacter.',
   'contact.email': 'Courriel',

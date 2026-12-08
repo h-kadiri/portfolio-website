@@ -497,13 +497,6 @@ ul { list-style: none; margin: 0; padding: 0; }
   color: var(--text-dim);
 }
 
-.project-desc {
-  margin-top: 10px;
-  font-size: 14px;
-  line-height: 1.6;
-  color: var(--text-dim);
-}
-
 .exp-tags,
 .project-tags {
   margin-top: 10px;
@@ -525,10 +518,6 @@ ul { list-style: none; margin: 0; padding: 0; }
   flex-direction: column;
   padding: 22px;
 }
-
-.project-desc { flex-grow: 1; }
-
-.project-tags { margin-top: 16px; }
 
 .project-card > * { position: relative; }
 
