@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#07080b">
 <meta name="color-scheme" content="dark">
+<meta name="description" content="Hatim Kadiri, Software Engineering Co-op student at Concordia University building machine learning and optimization tools.">
 <title>Hatim Kadiri — Portfolio</title>
 <link rel="stylesheet" href="./src/style.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,10 +25,10 @@
     <a href="#top" class="logo">HK<span class="dot">.</span></a>
     <nav class="nav-links">
       <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
       <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-      <a href="#" class="nav-cta">Resume</a>
+      <a href="#contact" class="nav-cta">Contact</a>
     </nav>
   </div>
 </header>
@@ -37,9 +38,10 @@
     <div class="hero-text-block">
       <h1>Hatim Kadiri</h1>
       <p class="hero-bio">
-        I'm a developer learning my craft one project at a time, from
-        command-line tools and games to small desktop apps. I like building
-        things that are simple, useful and clean.
+        Software Engineering Co-op student at Concordia University in Montreal.
+        I recently interned at IRIMAS in France, building machine learning and
+        optimization tools for researchers, and I like making technical tools
+        easy for anyone to use.
       </p>
     </div>
     <div class="photo-frame" aria-hidden="true">HK</div>
@@ -49,30 +51,44 @@
     <h2 class="section-title">Experience.</h2>
     <div class="exp-list">
 
-      <!-- Copy this block for each role, newest first. Set href to the company's site. -->
-      <a class="exp-card" href="#" target="_blank" rel="noopener">
-        <div class="exp-logo">C1</div>
+      <a class="exp-card" href="https://www.irimas.uha.fr/" target="_blank" rel="noopener">
+        <div class="exp-logo">IR</div>
         <div class="exp-body">
           <div class="exp-head">
-            <h3>Role Title</h3>
-            <span class="exp-date">Mon 2026 — Present</span>
+            <h3>Machine Learning &amp; Optimization Intern (Co-op)</h3>
+            <span class="exp-date">Sept — Dec 2026</span>
           </div>
-          <p class="exp-meta">Company · City, Country</p>
-          <p class="exp-desc">One sentence on what you built or owned, and the result.</p>
-          <p class="exp-tags">Python · Skill · Skill</p>
+          <p class="exp-meta">IRIMAS, Université de Haute-Alsace · Mulhouse, France</p>
+          <p class="exp-desc">
+            Built Predict Foams, an ML app that predicts foam properties for chemists, and a Python
+            optimization app based on Differential Evolution. Maintained the IRIMAS website in PHP and
+            presented Predict Foams at a research seminar in Strasbourg, using the feedback to make it
+            easier for non-technical users.
+          </p>
+          <p class="exp-tags">Python · Machine Learning · Metaheuristics · PHP</p>
         </div>
       </a>
 
-      <a class="exp-card" href="#" target="_blank" rel="noopener">
-        <div class="exp-logo">C2</div>
+    </div>
+  </section>
+
+  <section id="education" class="section">
+    <h2 class="section-title">Education.</h2>
+    <div class="exp-list">
+
+      <a class="exp-card" href="https://www.concordia.ca/" target="_blank" rel="noopener">
+        <div class="exp-logo">CU</div>
         <div class="exp-body">
           <div class="exp-head">
-            <h3>Role Title</h3>
-            <span class="exp-date">Mon — Mon 2025</span>
+            <h3>Bachelor of Engineering, Software Engineering Co-op</h3>
+            <span class="exp-date">2025 — 2029 (expected)</span>
           </div>
-          <p class="exp-meta">Company · City, Country</p>
-          <p class="exp-desc">One sentence on what you built or owned, and the result.</p>
-          <p class="exp-tags">Skill · Skill · Skill</p>
+          <p class="exp-meta">Concordia University · Montreal, QC</p>
+          <p class="exp-desc">
+            Relevant courses: Data Structures and Algorithms, Object-Oriented Programming II,
+            Principles of Programming Languages (in progress), Theoretical Computer Science (in progress).
+          </p>
+          <p class="exp-tags">Algorithms · OOP · Programming Languages · Theory</p>
         </div>
       </a>
 
@@ -83,22 +99,22 @@
     <h2 class="section-title">Projects.</h2>
     <div class="project-grid">
 
-      <a class="project-card" href="#" target="_blank" rel="noopener">
-        <h3>Snake Game</h3>
-        <p class="project-desc">Classic Snake with keyboard controls, a growing body, collisions and a live scoreboard.</p>
-        <p class="project-tags">Python · Turtle · OOP</p>
-      </a>
+      <article class="project-card">
+        <h3>Predict Foams</h3>
+        <p class="project-desc">Lets chemists test formulations before lab synthesis, track experiments against measured results and train about 40 ML models on their own data.</p>
+        <p class="project-tags">Python · Machine Learning</p>
+      </article>
 
-      <a class="project-card" href="#" target="_blank" rel="noopener">
-        <h3>Password Manager</h3>
-        <p class="project-desc">Desktop app that generates strong passwords and saves site, email and password entries to disk.</p>
-        <p class="project-tags">Python · Tkinter · GUI</p>
-      </a>
+      <article class="project-card">
+        <h3>Metaheuristic Demo</h3>
+        <p class="project-desc">Interactive Differential Evolution app that minimizes the Sphere, Rastrigin and Ackley functions, with 2D and 3D views and convergence graphs.</p>
+        <p class="project-tags">Python · Metaheuristics · Data viz</p>
+      </article>
 
-      <a class="project-card" href="#" target="_blank" rel="noopener">
-        <h3>Morse Code Converter</h3>
-        <p class="project-desc">Command-line tool that translates any word or phrase into Morse code using a full lookup table.</p>
-        <p class="project-tags">Python · CLI</p>
+      <a class="project-card" href="https://github.com/h-kadiri/portfolio-website" target="_blank" rel="noopener">
+        <h3>This Portfolio</h3>
+        <p class="project-desc">The site you're on: smooth scrolling, an animated background and scroll reveals, built and deployed with GitHub Actions.</p>
+        <p class="project-tags">TypeScript · Vite · CSS</p>
       </a>
 
     </div>
@@ -108,28 +124,39 @@
     <h2 class="section-title">Skills.</h2>
     <div class="skill-groups">
       <div class="skill-group">
-        <h3>Languages</h3>
+        <h3>Programming</h3>
         <ul class="skills-list">
           <li>Python</li>
-          <li>JavaScript</li>
-          <li>HTML</li>
-          <li>CSS</li>
+          <li>Java</li>
+          <li>C/C++</li>
+          <li>SQL</li>
+          <li>PHP</li>
         </ul>
       </div>
       <div class="skill-group">
-        <h3>Tools &amp; libraries</h3>
+        <h3>Tools</h3>
         <ul class="skills-list">
           <li>Git &amp; GitHub</li>
-          <li>Tkinter</li>
-          <li>Turtle</li>
+          <li>VS Code</li>
+          <li>IntelliJ</li>
+          <li>Eclipse</li>
+          <li>pgAdmin 4</li>
         </ul>
       </div>
       <div class="skill-group">
-        <h3>Strengths</h3>
+        <h3>Certifications</h3>
         <ul class="skills-list">
-          <li>OOP</li>
-          <li>Debugging</li>
-          <li>Problem solving</li>
+          <li>Machine Learning A-Z (AWS &amp; Python)</li>
+          <li>100 Days of Code: Python Pro</li>
+          <li>Complete SQL Bootcamp</li>
+          <li>Full-Stack Web Development</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3>Languages</h3>
+        <ul class="skills-list">
+          <li>French (fluent)</li>
+          <li>English (fluent)</li>
         </ul>
       </div>
     </div>
@@ -138,9 +165,9 @@
   <section id="contact" class="section contact">
     <h2 class="section-title">Get in touch.</h2>
     <div class="social-links">
-      <a href="#">LinkedIn</a>
-      <a href="#">GitHub</a>
-      <a href="mailto:you@example.com">Email</a>
+      <a href="https://www.linkedin.com/in/hatim-kadiri/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/h-kadiri" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:ha_kad@live.concordia.ca">Email</a>
     </div>
   </section>
 </main>

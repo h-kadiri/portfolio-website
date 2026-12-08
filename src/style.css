@@ -612,6 +612,12 @@ ul { list-style: none; margin: 0; padding: 0; }
   .exp-head { flex-direction: column; gap: 2px; }
 }
 
+/* Narrow phones: keep the nav on one line */
+@media (max-width: 440px) {
+  .nav-links a[href="#education"],
+  .nav-links a[href="#skills"] { display: none; }
+}
+
 /* Respect users who prefer less motion */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
