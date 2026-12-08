@@ -16,151 +16,89 @@
   <div class="nav-inner">
     <a href="#top" class="logo">YN<span class="dot">.</span></a>
     <nav class="nav-links">
-      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
+      <a href="#" class="nav-cta">Resume</a>
     </nav>
   </div>
 </header>
 
 <main>
   <section id="top" class="hero">
-    <p class="hero-eyebrow">Hi, my name is</p>
-    <h1>Your Name.</h1>
-    <h2>I build things for the web.</h2>
-    <p class="hero-text">
-      I'm a developer learning my craft one project at a time — from command-line
-      games to small desktop apps. This site is a running log of what I've built
-      along the way.
-    </p>
-    <a href="#projects" class="btn">See my work</a>
+    <div class="hero-text-block">
+      <h1>Your Name.</h1>
+      <p class="hero-tagline">Developer. Current focus: <span>Python</span>.</p>
+    </div>
+    <div class="photo-frame" aria-hidden="true">YN</div>
   </section>
 
-  <section id="about" class="section">
-    <h3 class="section-title"><span>01.</span> About Me</h3>
-    <div class="about-grid">
-      <div class="about-text">
-        <p>
-          Replace this paragraph with your own story: how you got into coding,
-          what you're learning right now, and what kind of problems you enjoy
-          solving. Keep it short — two or three sentences is plenty.
-        </p>
-        <p>
-          Mention what you're currently focused on (e.g. Python fundamentals,
-          exception handling, building small GUI and command-line tools) and
-          where you want to take it next.
-        </p>
-        <ul class="about-list">
-          <li>Python</li>
-          <li>HTML &amp; CSS</li>
-          <li>JavaScript</li>
-          <li>Git &amp; GitHub</li>
-        </ul>
-      </div>
-      <div class="about-photo" aria-hidden="true">
-        <div class="photo-frame">YN</div>
-      </div>
+  <section id="experience" class="section">
+    <h2 class="section-title">Experience.</h2>
+    <div class="exp-list">
+
+      <!-- Copy this block for each role, newest first. Set href to the company's site. -->
+      <a class="exp-card" href="#" target="_blank" rel="noopener">
+        <div class="exp-logo">C1</div>
+        <div class="exp-body">
+          <div class="exp-head">
+            <h3>Role Title</h3>
+            <span class="exp-date">Mon 2026 — Present</span>
+          </div>
+          <p class="exp-meta">Company · City, Country</p>
+          <p class="exp-tags">Python · Skill · Skill</p>
+        </div>
+      </a>
+
+      <a class="exp-card" href="#" target="_blank" rel="noopener">
+        <div class="exp-logo">C2</div>
+        <div class="exp-body">
+          <div class="exp-head">
+            <h3>Role Title</h3>
+            <span class="exp-date">Mon — Mon 2025</span>
+          </div>
+          <p class="exp-meta">Company · City, Country</p>
+          <p class="exp-tags">Skill · Skill · Skill</p>
+        </div>
+      </a>
+
     </div>
   </section>
 
   <section id="projects" class="section">
-    <h3 class="section-title"><span>02.</span> Projects</h3>
+    <h2 class="section-title">Projects.</h2>
     <div class="project-grid">
 
-      <article class="project-card">
-        <div class="project-top">
-          <span class="folder-icon">&#128194;</span>
-          <div class="project-links">
-            <a href="#" title="GitHub repo">GitHub</a>
-          </div>
-        </div>
-        <h4>Snake Game</h4>
-        <p>
-          A classic Snake built with Python's turtle graphics — keyboard-controlled
-          movement, a growing body that follows the head, food, collisions, and a
-          live scoreboard.
-        </p>
-        <ul class="tags">
-          <li>Python</li>
-          <li>Turtle</li>
-          <li>OOP</li>
-        </ul>
-      </article>
+      <a class="project-card" href="#" target="_blank" rel="noopener">
+        <h3>Snake Game</h3>
+        <p class="project-tags">Python · Turtle · OOP</p>
+      </a>
 
-      <article class="project-card">
-        <div class="project-top">
-          <span class="folder-icon">&#128194;</span>
-          <div class="project-links">
-            <a href="#" title="GitHub repo">GitHub</a>
-          </div>
-        </div>
-        <h4>Password Manager</h4>
-        <p>
-          A desktop password manager built with Tkinter — generates strong random
-          passwords, saves website/email/password entries, and confirms each save
-          with a native dialog before writing to disk.
-        </p>
-        <ul class="tags">
-          <li>Python</li>
-          <li>Tkinter</li>
-          <li>GUI</li>
-        </ul>
-      </article>
+      <a class="project-card" href="#" target="_blank" rel="noopener">
+        <h3>Password Manager</h3>
+        <p class="project-tags">Python · Tkinter · GUI</p>
+      </a>
 
-      <article class="project-card">
-        <div class="project-top">
-          <span class="folder-icon">&#128194;</span>
-          <div class="project-links">
-            <a href="#" title="GitHub repo">GitHub</a>
-          </div>
-        </div>
-        <h4>Morse Code Converter</h4>
-        <p>
-          A command-line tool that translates any typed word or phrase into Morse
-          code in real time, using a full letter/digit/punctuation lookup table.
-        </p>
-        <ul class="tags">
-          <li>Python</li>
-          <li>CLI</li>
-          <li>Dictionaries</li>
-        </ul>
-      </article>
+      <a class="project-card" href="#" target="_blank" rel="noopener">
+        <h3>Morse Code Converter</h3>
+        <p class="project-tags">Python · CLI</p>
+      </a>
 
-    </div>
-  </section>
-
-  <section id="skills" class="section">
-    <h3 class="section-title"><span>03.</span> Skills</h3>
-    <div class="skills-grid">
-      <div class="skill-pill">Python</div>
-      <div class="skill-pill">HTML5</div>
-      <div class="skill-pill">CSS3</div>
-      <div class="skill-pill">JavaScript</div>
-      <div class="skill-pill">Git</div>
-      <div class="skill-pill">Tkinter</div>
-      <div class="skill-pill">Debugging</div>
-      <div class="skill-pill">Problem Solving</div>
     </div>
   </section>
 
   <section id="contact" class="section contact">
-    <h3 class="section-title"><span>04.</span> Get In Touch</h3>
-    <p class="contact-text">
-      I'm always open to feedback, collaboration, or just talking shop about code.
-      Feel free to reach out.
-    </p>
-    <a href="mailto:you@example.com" class="btn">Say Hello</a>
+    <h2 class="section-title">Get in touch.</h2>
     <div class="social-links">
-      <a href="#" title="GitHub">GitHub</a>
-      <a href="#" title="LinkedIn">LinkedIn</a>
-      <a href="#" title="Twitter / X">Twitter</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">GitHub</a>
+      <a href="mailto:you@example.com">Email</a>
     </div>
   </section>
 </main>
 
 <footer class="footer">
-  <p>Built by Your Name — designed &amp; coded from scratch.</p>
+  <p>© 2026 Your Name</p>
 </footer>
 
 <script src="script.js"></script>

@@ -22,13 +22,9 @@ document.querySelectorAll('main section[id]').forEach((s) => sectionObserver.obs
 if (!prefersReducedMotion && 'IntersectionObserver' in window) {
   const groups = [
     ['.section-title', 0],
-    ['.about-text', 0.1],
-    ['.about-photo', 0.2],
-    ['.project-card', 0.12],   // staggered
-    ['.skill-pill', 0.05],     // staggered
-    ['.contact-text', 0.1],
-    ['.contact .btn', 0.2],
-    ['.social-links', 0.3],
+    ['.exp-card', 0.1],        // staggered
+    ['.project-card', 0.1],    // staggered
+    ['.social-links a', 0.06], // staggered
   ];
 
   const revealObserver = new IntersectionObserver((entries, obs) => {
@@ -53,8 +49,8 @@ if (!prefersReducedMotion && 'IntersectionObserver' in window) {
   });
 }
 
-/* Project cards: soft spotlight that follows the cursor */
-document.querySelectorAll('.project-card').forEach((card) => {
+/* Cards: soft spotlight that follows the cursor */
+document.querySelectorAll('.exp-card, .project-card').forEach((card) => {
   card.addEventListener('pointermove', (e) => {
     const rect = card.getBoundingClientRect();
     card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
