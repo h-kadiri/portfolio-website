@@ -1,6 +1,9 @@
 import { initSmoothScroll } from './smooth-scroll';
 import { initBackground } from './background';
 import { initNav, initReveal, initCardSpotlight } from './ui';
+import { initI18n } from './i18n';
+
+initI18n();
 
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 

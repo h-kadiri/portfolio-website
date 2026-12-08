@@ -24,11 +24,12 @@
   <div class="nav-inner">
     <a href="#top" class="logo">HK<span class="dot">.</span></a>
     <nav class="nav-links">
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-      <a href="./Hatim_Kadiri_Resume.pdf" class="nav-cta" target="_blank" rel="noopener">Resume</a>
+      <a href="#experience" data-i18n="nav.experience">Experience</a>
+      <a href="#projects" data-i18n="nav.projects">Projects</a>
+      <a href="#skills" data-i18n="nav.skills">Skills</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+      <a href="./Hatim_Kadiri_Resume.pdf" class="nav-cta" target="_blank" rel="noopener" data-i18n="nav.resume" data-i18n-href="resume.href">Resume</a>
+      <button type="button" class="lang-toggle" lang="fr" aria-label="Passer en français">FR</button>
     </nav>
   </div>
 </header>
@@ -37,7 +38,7 @@
   <section id="top" class="hero">
     <div class="hero-text-block">
       <h1>Hatim Kadiri</h1>
-      <p class="hero-bio">
+      <p class="hero-bio" data-i18n="hero.bio">
         Software Engineering Co-op student at Concordia University in Montreal.
         I recently interned at IRIMAS in France, building machine learning and
         optimization tools for researchers, and I like making technical tools
@@ -48,18 +49,18 @@
   </section>
 
   <section id="experience" class="section">
-    <h2 class="section-title">Experience.</h2>
+    <h2 class="section-title" data-i18n="exp.title">Experience.</h2>
     <div class="exp-list">
 
       <a class="exp-card" href="https://www.irimas.uha.fr/" target="_blank" rel="noopener">
         <div class="exp-logo">IR</div>
         <div class="exp-body">
           <div class="exp-head">
-            <h3>Machine Learning &amp; Optimization Intern (Co-op)</h3>
-            <span class="exp-date">Sept — Dec 2026</span>
+            <h3 data-i18n="exp.irimas.role">Machine Learning &amp; Optimization Intern (Co-op)</h3>
+            <span class="exp-date" data-i18n="exp.irimas.date">Sept — Dec 2026</span>
           </div>
           <p class="exp-meta">IRIMAS, Université de Haute-Alsace · Mulhouse, France</p>
-          <p class="exp-tags">Python · Machine Learning · Metaheuristics · PHP</p>
+          <p class="exp-tags" data-i18n="exp.irimas.tags">Python · Machine Learning · Metaheuristics · PHP</p>
         </div>
       </a>
 
@@ -67,24 +68,24 @@
   </section>
 
   <section id="projects" class="section">
-    <h2 class="section-title">Projects.</h2>
+    <h2 class="section-title" data-i18n="projects.title">Projects.</h2>
     <div class="project-grid">
 
       <article class="project-card">
         <h3>Predict Foams</h3>
-        <p class="project-desc">Lets chemists test formulations before lab synthesis, track experiments against measured results and train about 40 ML models on their own data.</p>
-        <p class="project-tags">Python · Machine Learning</p>
+        <p class="project-desc" data-i18n="projects.foams.desc">Lets chemists test formulations before lab synthesis, track experiments against measured results and train about 40 ML models on their own data.</p>
+        <p class="project-tags" data-i18n="projects.foams.tags">Python · Machine Learning</p>
       </article>
 
       <article class="project-card">
         <h3>Metaheuristic Demo</h3>
-        <p class="project-desc">Interactive Differential Evolution app that minimizes the Sphere, Rastrigin and Ackley functions, with 2D and 3D views and convergence graphs.</p>
-        <p class="project-tags">Python · Metaheuristics · Data viz</p>
+        <p class="project-desc" data-i18n="projects.de.desc">Interactive Differential Evolution app that minimizes the Sphere, Rastrigin and Ackley functions, with 2D and 3D views and convergence graphs.</p>
+        <p class="project-tags" data-i18n="projects.de.tags">Python · Metaheuristics · Data viz</p>
       </article>
 
       <a class="project-card" href="https://github.com/h-kadiri/portfolio-website" target="_blank" rel="noopener">
-        <h3>This Portfolio</h3>
-        <p class="project-desc">The site you're on: smooth scrolling, an animated background and scroll reveals, built and deployed with GitHub Actions.</p>
+        <h3 data-i18n="projects.site.name">This Portfolio</h3>
+        <p class="project-desc" data-i18n="projects.site.desc">The site you're on: smooth scrolling, an animated background and scroll reveals, built and deployed with GitHub Actions.</p>
         <p class="project-tags">TypeScript · Vite · CSS</p>
       </a>
 
@@ -92,10 +93,10 @@
   </section>
 
   <section id="skills" class="section">
-    <h2 class="section-title">Skills.</h2>
+    <h2 class="section-title" data-i18n="skills.title">Skills.</h2>
     <div class="skill-groups">
       <div class="skill-group">
-        <h3>Programming</h3>
+        <h3 data-i18n="skills.programming">Programming</h3>
         <ul class="skills-list">
           <li>Python</li>
           <li>Java</li>
@@ -105,7 +106,7 @@
         </ul>
       </div>
       <div class="skill-group">
-        <h3>Tools</h3>
+        <h3 data-i18n="skills.tools">Tools</h3>
         <ul class="skills-list">
           <li>Git &amp; GitHub</li>
           <li>VS Code</li>
@@ -115,7 +116,7 @@
         </ul>
       </div>
       <div class="skill-group">
-        <h3>Certifications</h3>
+        <h3 data-i18n="skills.certifications">Certifications</h3>
         <ul class="skills-list">
           <li>Machine Learning A-Z (AWS &amp; Python)</li>
           <li>100 Days of Code: Python Pro</li>
@@ -124,22 +125,22 @@
         </ul>
       </div>
       <div class="skill-group">
-        <h3>Languages</h3>
+        <h3 data-i18n="skills.languages">Languages</h3>
         <ul class="skills-list">
-          <li>French (fluent)</li>
-          <li>English (fluent)</li>
+          <li data-i18n="skills.french">French (fluent)</li>
+          <li data-i18n="skills.english">English (fluent)</li>
         </ul>
       </div>
     </div>
   </section>
 
   <section id="contact" class="section contact">
-    <h2 class="section-title">Get in touch.</h2>
+    <h2 class="section-title" data-i18n="contact.title">Get in touch.</h2>
     <div class="social-links">
       <a href="https://www.linkedin.com/in/hatim-kadiri/" target="_blank" rel="noopener">LinkedIn</a>
       <a href="https://github.com/h-kadiri" target="_blank" rel="noopener">GitHub</a>
-      <a href="mailto:ha_kad@live.concordia.ca">Email</a>
-      <a href="./Hatim_Kadiri_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+      <a href="mailto:ha_kad@live.concordia.ca" data-i18n="contact.email">Email</a>
+      <a href="./Hatim_Kadiri_Resume.pdf" target="_blank" rel="noopener" data-i18n="contact.resume" data-i18n-href="resume.href">Resume (PDF)</a>
     </div>
   </section>
 </main>
