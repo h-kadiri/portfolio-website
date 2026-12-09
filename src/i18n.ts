@@ -13,8 +13,10 @@ const FR: Record<string, string> = {
   'nav.resume': 'CV',
   'resume.href': './Hatim_Kadiri_CV.pdf',
 
-  'hero.bio':
-    "Étudiant en génie logiciel (Co-op) à l'Université Concordia, à Montréal. Plus récemment, j'ai effectué un stage en apprentissage automatique et en optimisation à l'IRIMAS, en France, où j'ai développé des outils destinés aux chercheurs. Je m'attache à rendre les outils techniques complexes accessibles et intuitifs.",
+  'hero.fact.school': 'Génie logiciel · Concordia',
+  'hero.interests': 'Intérêts',
+  'hero.interest.ml': 'Apprentissage automatique',
+  'hero.interest.opt': 'Optimisation',
 
   'exp.title': 'Expérience.',
   'exp.irimas.role': 'Stagiaire en apprentissage automatique et optimisation (Coop)',
