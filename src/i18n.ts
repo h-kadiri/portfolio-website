@@ -14,7 +14,7 @@ const FR: Record<string, string> = {
   'resume.href': './Hatim_Kadiri_CV.pdf',
 
   'hero.bio':
-    "Étudiant en génie logiciel (Co-op) à l'Université Concordia, à Montréal. Je transforme l'apprentissage automatique et l'optimisation en outils simples à utiliser. Pendant mon stage à l'IRIMAS, en France, j'ai conçu Predict Foams, une application qui permet aux chimistes de prédire les propriétés d'une mousse avant de la fabriquer en laboratoire.",
+    "Étudiant en génie logiciel (Co-op) à l'Université Concordia, à Montréal. Plus récemment, j'ai effectué un stage en apprentissage automatique et en optimisation à l'IRIMAS, en France, où j'ai développé des outils destinés aux chercheurs. Je m'attache à rendre les outils techniques complexes accessibles et intuitifs.",
 
   'exp.title': 'Expérience.',
   'exp.irimas.role': 'Stagiaire en apprentissage automatique et optimisation (Coop)',
