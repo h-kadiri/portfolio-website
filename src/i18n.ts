@@ -55,6 +55,7 @@ const FR: Record<string, string> = {
   'skills.cert.meta': 'Udemy · oct. 2026',
 
   'contact.title': 'Me contacter',
+  'contact.email': 'Courriel',
 
   'footer.top': 'Haut de page',
 };

@@ -11,6 +11,10 @@
   --text-dim: #a29f98;
   --text-faint: #6f6c65;
   --accent: #f0743e;
+  --nav-bg: rgba(15, 15, 14, 0.86);
+  --backdrop: rgba(8, 8, 7, 0.78);
+  --selection: rgba(240, 116, 62, 0.3);
+  --grain: 0.03;
 
   --serif: "Instrument Serif", Georgia, "Times New Roman", serif;
   --sans: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
@@ -19,6 +23,27 @@
   --width: min(880px, 100% - 48px);
   --nav-height: 60px;
   --ease: cubic-bezier(0.25, 0.8, 0.3, 1);
+  color-scheme: dark;
+}
+
+/* Light theme: follows the system appearance (macOS Light / Dark) */
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #fbfaf8;
+    --surface: #ffffff;
+    --surface-2: #f3f2ee;
+    --rule: #e6e3dd;
+    --rule-strong: #cdc9c0;
+    --text: #1a1916;
+    --text-dim: #5d5a53;
+    --text-faint: #858179;
+    --accent: #dc5a22;
+    --nav-bg: rgba(251, 250, 248, 0.86);
+    --backdrop: rgba(26, 25, 22, 0.35);
+    --selection: rgba(220, 90, 34, 0.2);
+    --grain: 0.025;
+    color-scheme: light;
+  }
 }
 
 * { box-sizing: border-box; }
@@ -47,11 +72,11 @@ body::after {
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  opacity: 0.03;
+  opacity: var(--grain);
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
-::selection { background: rgba(240, 116, 62, 0.3); color: var(--text); }
+::selection { background: var(--selection); color: var(--text); }
 
 a { color: inherit; text-decoration: none; }
 
@@ -109,7 +134,7 @@ html.lenis-smooth { scroll-behavior: auto !important; }
   position: sticky;
   top: 0;
   z-index: 10;
-  background: rgba(15, 15, 14, 0.86);
+  background: var(--nav-bg);
   -webkit-backdrop-filter: blur(10px);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid transparent;
@@ -124,13 +149,7 @@ html.lenis-smooth { scroll-behavior: auto !important; }
   margin: 0 auto;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-}
-
-.logo {
-  font-size: 14px;
-  font-weight: 500;
-  letter-spacing: 0.01em;
+  justify-content: flex-end;
 }
 
 .nav-links {
@@ -488,7 +507,7 @@ html.lenis-smooth { scroll-behavior: auto !important; }
   overscroll-behavior: contain;
 }
 
-.project-dialog::backdrop { background: rgba(8, 8, 7, 0.78); }
+.project-dialog::backdrop { background: var(--backdrop); }
 
 .project-dialog[open] { animation: dialog-in 0.3s var(--ease); }
 .project-dialog[open]::backdrop { animation: backdrop-in 0.3s var(--ease); }
