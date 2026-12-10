@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#07080b">
+<meta name="theme-color" content="#0f0f0e">
 <meta name="color-scheme" content="dark">
 <meta name="description" content="Hatim Kadiri, Software Engineering Co-op student at Concordia University building machine learning and optimization tools.">
 <title>Hatim Kadiri — Portfolio</title>
@@ -22,22 +22,17 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="./src/style.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
 
-<div class="bg" aria-hidden="true">
-  <div class="bg-orb bg-orb--1"></div>
-  <div class="bg-orb bg-orb--2"></div>
-  <div class="bg-orb bg-orb--3"></div>
-  <div class="bg-grid"></div>
-</div>
-
 <header class="nav">
   <div class="nav-inner">
-    <a href="#top" class="logo">HK<span class="dot">.</span></a>
+    <a href="#top" class="logo">Hatim Kadiri</a>
     <nav class="nav-links">
-      <a href="./Hatim_Kadiri_Resume.pdf" class="nav-cta" target="_blank" rel="noopener" data-i18n="nav.resume" data-i18n-href="resume.href">Resume</a>
+      <a href="./Hatim_Kadiri_Resume.pdf" class="nav-link" target="_blank" rel="noopener" data-i18n-href="resume.href"><span data-i18n="nav.resume">Resume</span><svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+      <span class="nav-sep" aria-hidden="true"></span>
       <button type="button" class="lang-toggle" lang="fr" aria-label="Passer en français">FR</button>
     </nav>
   </div>
@@ -45,54 +40,47 @@
 
 <main>
   <section id="top" class="hero">
-    <div class="hero-text-block">
-      <h1>Hatim Kadiri</h1>
-      <ul class="hero-facts">
-        <li>
-          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 14.5s5-4.6 5-8.5A5 5 0 0 0 3 6c0 3.9 5 8.5 5 8.5z"/><circle cx="8" cy="6" r="1.8"/></svg>
-          <span>Montréal, QC</span>
-        </li>
-        <li>
-          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 6 8 3l6.5 3L8 9 1.5 6z"/><path d="M4.5 7.6V11c0 .9 1.6 2 3.5 2s3.5-1.1 3.5-2V7.6"/></svg>
-          <span data-i18n="hero.fact.school">Software Engineering · Concordia</span>
-        </li>
-      </ul>
-      <div class="hero-interests">
-        <span class="hero-interests-label">
-          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5c.4 2.9 1.6 4.1 4.5 4.5-2.9.4-4.1 1.6-4.5 4.5-.4-2.9-1.6-4.1-4.5-4.5 2.9-.4 4.1-1.6 4.5-4.5z"/><path d="M12.5 10.5c.2 1.3.7 1.8 2 2-1.3.2-1.8.7-2 2-.2-1.3-.7-1.8-2-2 1.3-.2 1.8-.7 2-2z"/></svg>
-          <span data-i18n="hero.interests">Interests</span>
-        </span>
-        <ul>
-          <li>GenAI</li>
-          <li data-i18n="hero.interest.ml">Machine Learning</li>
-          <li data-i18n="hero.interest.opt">Optimization</li>
-        </ul>
+    <h1>Hatim <em>Kadiri</em></h1>
+    <dl class="hero-facts">
+      <div>
+        <dt data-i18n="hero.label.based">Based in</dt>
+        <dd>Montréal, QC</dd>
       </div>
-    </div>
-    <div class="photo-frame" aria-hidden="true">HK</div>
+      <div>
+        <dt data-i18n="hero.label.study">Studying</dt>
+        <dd data-i18n="hero.fact.school">Software Engineering, Concordia University</dd>
+      </div>
+      <div>
+        <dt data-i18n="hero.interests">Interests</dt>
+        <dd>
+          <ul class="inline-list">
+            <li>GenAI</li>
+            <li data-i18n="hero.interest.ml">Machine Learning</li>
+            <li data-i18n="hero.interest.opt">Optimization</li>
+          </ul>
+        </dd>
+      </div>
+    </dl>
   </section>
 
   <section id="experience" class="section">
-    <h2 class="section-title" data-i18n="exp.title">Experience.</h2>
-    <div class="exp-list">
-
-      <a class="exp-card" href="https://www.irimas.uha.fr/" target="_blank" rel="noopener">
-        <div class="exp-logo">IR</div>
+    <h2 class="section-title"><span class="section-num">01</span><span data-i18n="exp.title">Experience</span></h2>
+    <ol class="exp-list">
+      <li class="exp-item">
+        <p class="exp-date" data-i18n="exp.irimas.date">Sept — Dec 2026</p>
         <div class="exp-body">
-          <div class="exp-head">
-            <h3 data-i18n="exp.irimas.role">Machine Learning &amp; Optimization Intern (Co-op)</h3>
-            <span class="exp-date" data-i18n="exp.irimas.date">Sept — Dec 2026</span>
-          </div>
+          <h3>
+            <a href="https://www.irimas.uha.fr/" target="_blank" rel="noopener"><span data-i18n="exp.irimas.role">Machine Learning &amp; Optimization Intern (Co-op)</span><svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+          </h3>
           <p class="exp-meta">IRIMAS, Université de Haute-Alsace · Mulhouse, France</p>
           <p class="exp-tags" data-i18n="exp.irimas.tags">Python · Machine Learning · Metaheuristics · PHP</p>
         </div>
-      </a>
-
-    </div>
+      </li>
+    </ol>
   </section>
 
   <section id="projects" class="section">
-    <h2 class="section-title" data-i18n="projects.title">Projects.</h2>
+    <h2 class="section-title"><span class="section-num">02</span><span data-i18n="projects.title">Projects</span></h2>
     <div class="project-grid">
 
       <a class="project-card" href="#" role="button" aria-haspopup="dialog" data-dialog="foams-dialog">
@@ -155,9 +143,11 @@
           </svg>
         </div>
         <div class="project-body">
-          <span class="project-private" data-i18n="projects.private">Private</span>
-          <span class="project-index">01</span>
-          <h3>Predict Foams</h3>
+          <div class="project-head">
+            <span class="project-index">01</span>
+            <h3>Predict Foams</h3>
+            <span class="project-private" data-i18n="projects.private">Private</span>
+          </div>
           <ul class="project-chips">
             <li>Python</li>
             <li data-i18n="projects.tag.ml">Machine Learning</li>
@@ -201,9 +191,11 @@
           </svg>
         </div>
         <div class="project-body">
-          <svg class="project-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg>
-          <span class="project-index">02</span>
-          <h3>Metaheuristic Demo</h3>
+          <div class="project-head">
+            <span class="project-index">02</span>
+            <h3>Metaheuristic Demo</h3>
+            <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg>
+          </div>
           <ul class="project-chips">
             <li>Python</li>
             <li data-i18n="projects.tag.meta">Metaheuristics</li>
@@ -216,11 +208,11 @@
   </section>
 
   <section id="skills" class="section">
-    <h2 class="section-title" data-i18n="skills.title">Skills.</h2>
+    <h2 class="section-title"><span class="section-num">03</span><span data-i18n="skills.title">Skills</span></h2>
     <div class="skill-groups">
       <div class="skill-group">
         <h3 data-i18n="skills.programming">Programming</h3>
-        <ul class="skills-list">
+        <ul class="inline-list skills-list">
           <li>Python</li>
           <li>Java</li>
           <li>TypeScript</li>
@@ -233,31 +225,31 @@
         <h3 data-i18n="skills.certifications">Certifications</h3>
         <ul class="cert-list">
           <li>
-            <a class="cert-card" href="https://ude.my/UC-2e7142bf-a706-4cd2-92aa-bb3fc00f532f" target="_blank" rel="noopener">
+            <a class="cert-row" href="https://ude.my/UC-2e7142bf-a706-4cd2-92aa-bb3fc00f532f" target="_blank" rel="noopener">
               <span class="cert-name">Machine Learning A-Z (AWS &amp; Python)</span>
               <span class="cert-meta" data-i18n="skills.cert.meta">Udemy · Oct 2026</span>
-              <svg class="cert-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg>
+              <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg>
             </a>
           </li>
           <li>
-            <a class="cert-card" href="https://ude.my/UC-a8ba02d4-3373-4f04-b5fc-a0ca9e92ebba" target="_blank" rel="noopener">
+            <a class="cert-row" href="https://ude.my/UC-a8ba02d4-3373-4f04-b5fc-a0ca9e92ebba" target="_blank" rel="noopener">
               <span class="cert-name">100 Days of Code: Python Pro</span>
               <span class="cert-meta" data-i18n="skills.cert.meta">Udemy · Oct 2026</span>
-              <svg class="cert-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg>
+              <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg>
             </a>
           </li>
           <li>
-            <a class="cert-card" href="https://ude.my/UC-691bec83-3dba-40ae-8193-373cf9401f7c" target="_blank" rel="noopener">
+            <a class="cert-row" href="https://ude.my/UC-691bec83-3dba-40ae-8193-373cf9401f7c" target="_blank" rel="noopener">
               <span class="cert-name">Complete SQL Bootcamp</span>
               <span class="cert-meta" data-i18n="skills.cert.meta">Udemy · Oct 2026</span>
-              <svg class="cert-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg>
+              <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg>
             </a>
           </li>
           <li>
-            <a class="cert-card" href="https://ude.my/UC-01cf1c41-6974-4a88-92a0-15700bcb922b" target="_blank" rel="noopener">
+            <a class="cert-row" href="https://ude.my/UC-01cf1c41-6974-4a88-92a0-15700bcb922b" target="_blank" rel="noopener">
               <span class="cert-name">Full-Stack Web Development</span>
               <span class="cert-meta" data-i18n="skills.cert.meta">Udemy · Oct 2026</span>
-              <svg class="cert-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg>
+              <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg>
             </a>
           </li>
         </ul>
@@ -266,22 +258,29 @@
   </section>
 
   <section id="contact" class="section contact">
-    <h2 class="section-title" data-i18n="contact.title">Get in touch.</h2>
-    <div class="social-links">
-      <a href="https://www.linkedin.com/in/hatim-kadiri/" target="_blank" rel="noopener">
-        <svg class="icon-fill" viewBox="0 0 16 16" aria-hidden="true"><path d="M13.63 0H2.37A2.37 2.37 0 0 0 0 2.37v11.26A2.37 2.37 0 0 0 2.37 16h11.26A2.37 2.37 0 0 0 16 13.63V2.37A2.37 2.37 0 0 0 13.63 0zM4.87 13.4H2.5V6.05h2.37v7.35zM3.68 5.05a1.37 1.37 0 1 1 0-2.74 1.37 1.37 0 0 1 0 2.74zm9.82 8.35h-2.36V9.82c0-.85-.02-1.95-1.19-1.95-1.19 0-1.37.93-1.37 1.89v3.64H6.22V6.05h2.27v1h.03c.32-.6 1.09-1.23 2.24-1.23 2.4 0 2.84 1.58 2.84 3.63v3.95z"/></svg>
-        <span>LinkedIn</span>
-      </a>
-      <a href="https://github.com/h-kadiri" target="_blank" rel="noopener">
-        <svg class="icon-fill" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-        <span>GitHub</span>
-      </a>
-      <a href="mailto:ha_kad@live.concordia.ca">
-        <svg class="icon-stroke" viewBox="0 0 16 16" aria-hidden="true"><rect x="1.5" y="3" width="13" height="10" rx="2"/><path d="m2.2 4.6 5.8 4.3 5.8-4.3"/></svg>
-        <span data-i18n="contact.email">Email</span>
-      </a>
-    </div>
+    <h2 class="section-title"><span class="section-num">04</span><span data-i18n="contact.title">Get in touch</span></h2>
+    <ul class="social-links">
+      <li>
+        <a href="https://www.linkedin.com/in/hatim-kadiri/" target="_blank" rel="noopener">
+          <svg class="icon-fill" viewBox="0 0 16 16" aria-hidden="true"><path d="M13.63 0H2.37A2.37 2.37 0 0 0 0 2.37v11.26A2.37 2.37 0 0 0 2.37 16h11.26A2.37 2.37 0 0 0 16 13.63V2.37A2.37 2.37 0 0 0 13.63 0zM4.87 13.4H2.5V6.05h2.37v7.35zM3.68 5.05a1.37 1.37 0 1 1 0-2.74 1.37 1.37 0 0 1 0 2.74zm9.82 8.35h-2.36V9.82c0-.85-.02-1.95-1.19-1.95-1.19 0-1.37.93-1.37 1.89v3.64H6.22V6.05h2.27v1h.03c.32-.6 1.09-1.23 2.24-1.23 2.4 0 2.84 1.58 2.84 3.63v3.95z"/></svg>
+          <span>LinkedIn</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://github.com/h-kadiri" target="_blank" rel="noopener">
+          <svg class="icon-fill" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+          <span>GitHub</span>
+        </a>
+      </li>
+      <li>
+        <a href="mailto:ha_kad@live.concordia.ca">
+          <svg class="icon-stroke" viewBox="0 0 16 16" aria-hidden="true"><rect x="1.5" y="3" width="13" height="10" rx="2"/><path d="m2.2 4.6 5.8 4.3 5.8-4.3"/></svg>
+          <span>ha_kad@live.concordia.ca</span>
+        </a>
+      </li>
+    </ul>
   </section>
+
   <dialog id="foams-dialog" class="project-dialog" aria-labelledby="foams-dialog-title" data-lenis-prevent>
     <div class="dialog-inner">
       <button type="button" class="dialog-close">
@@ -312,6 +311,7 @@
 
 <footer class="footer">
   <p>© <span id="footer-year">2026</span> Hatim Kadiri</p>
+  <a href="#top" class="footer-top"><span data-i18n="footer.top">Back to top</span> ↑</a>
 </footer>
 
 <script type="module" src="/src/main.ts"></script>

@@ -13,17 +13,19 @@ const FR: Record<string, string> = {
   'nav.resume': 'CV',
   'resume.href': './Hatim_Kadiri_CV.pdf',
 
-  'hero.fact.school': 'Génie logiciel · Concordia',
+  'hero.label.based': 'Basé à',
+  'hero.label.study': 'Études',
+  'hero.fact.school': 'Génie logiciel, Université Concordia',
   'hero.interests': 'Intérêts',
   'hero.interest.ml': 'Apprentissage automatique',
   'hero.interest.opt': 'Optimisation',
 
-  'exp.title': 'Expérience.',
+  'exp.title': 'Expérience',
   'exp.irimas.role': 'Stagiaire en apprentissage automatique et optimisation (Coop)',
   'exp.irimas.date': 'sept. — déc. 2026',
   'exp.irimas.tags': 'Python · Apprentissage automatique · Métaheuristiques · PHP',
 
-  'projects.title': 'Projets.',
+  'projects.title': 'Projets',
   'projects.tag.ml': 'Apprentissage automatique',
   'projects.tag.meta': 'Métaheuristiques',
   'projects.tag.viz': 'Visualisation de données',
@@ -47,13 +49,14 @@ const FR: Record<string, string> = {
   'foams.f4.text': "Toute l'interface fonctionne en français et en anglais.",
   'foams.note': "Le code est privé : il a été conçu pour un laboratoire de recherche.",
 
-  'skills.title': 'Compétences.',
+  'skills.title': 'Compétences',
   'skills.programming': 'Programmation',
   'skills.certifications': 'Certifications',
   'skills.cert.meta': 'Udemy · oct. 2026',
 
-  'contact.title': 'Me contacter.',
-  'contact.email': 'Courriel',
+  'contact.title': 'Me contacter',
+
+  'footer.top': 'Haut de page',
 };
 
 const STORAGE_KEY = 'lang';
