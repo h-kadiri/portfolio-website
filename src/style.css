@@ -305,115 +305,18 @@ html.lenis-smooth { scroll-behavior: auto !important; }
 /* ------------------------------------------------------------------
    Projects
    ------------------------------------------------------------------ */
-.project-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 16px;
-}
+.project-grid { border-top: 1px solid var(--rule); }
 
 .project-card {
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
-  background: var(--surface);
-  border: 1px solid var(--rule);
-  border-radius: 6px;
-  transition: border-color 0.3s var(--ease), background 0.3s var(--ease);
-}
-
-.project-card:hover {
-  border-color: var(--rule-strong);
-  background: var(--surface-2);
-}
-
-.project-visual {
-  position: relative;
-  aspect-ratio: 16 / 10;
-  overflow: hidden;
+  display: block;
+  padding: 14px 0 15px;
   border-bottom: 1px solid var(--rule);
-  background: #121210;
 }
-
-.project-art {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  transition: transform 0.8s var(--ease);
-}
-
-.project-card:hover .project-art { transform: scale(1.03); }
-
-/* Predict Foams */
-.project-art stop { stop-color: var(--accent); }
-
-.pv-bubble {
-  fill: url(#pv-bubble-fill);
-  stroke: rgba(240, 116, 62, 0.42);
-  stroke-width: 1;
-}
-
-.pv-shine { fill: rgba(235, 233, 228, 0.28); }
-
-.pv-rise {
-  fill: none;
-  stroke: rgba(240, 116, 62, 0.55);
-  stroke-width: 1;
-  animation: pv-rise 7s linear infinite;
-}
-
-@keyframes pv-rise {
-  0%   { transform: translateY(0);      opacity: 0; }
-  15%  { opacity: 1; }
-  100% { transform: translateY(-150px); opacity: 0; }
-}
-
-/* Metaheuristic Demo */
-.pv-contour {
-  fill: none;
-  stroke: rgba(235, 233, 228, calc(0.3 - var(--i) * 0.033));
-  stroke-width: 1;
-}
-
-.pv-particle {
-  fill: var(--text);
-  animation: pv-converge 6.3s var(--ease) infinite;
-}
-
-@keyframes pv-converge {
-  0%   { transform: translate(var(--x), var(--y)); opacity: 0; }
-  12%  { opacity: 0.85; }
-  75%  { transform: translate(0, 0); opacity: 0.85; }
-  100% { transform: translate(0, 0); opacity: 0; }
-}
-
-.pv-min-glow {
-  fill: rgba(240, 116, 62, 0.14);
-  transform-box: fill-box;
-  transform-origin: center;
-  animation: pv-pulse 3s ease-in-out infinite;
-}
-
-.pv-min-dot { fill: var(--accent); }
-
-.pv-min-cross {
-  stroke: rgba(240, 116, 62, 0.6);
-  stroke-width: 1;
-  stroke-linecap: round;
-}
-
-@keyframes pv-pulse {
-  0%, 100% { transform: scale(1);   opacity: 0.7; }
-  50%      { transform: scale(1.6); opacity: 0.2; }
-}
-
-/* Card text */
-.project-body { padding: 16px 18px 18px; }
 
 .project-head {
   display: flex;
   align-items: baseline;
-  gap: 10px;
+  gap: 12px;
 }
 
 .project-index {
@@ -425,7 +328,10 @@ html.lenis-smooth { scroll-behavior: auto !important; }
 .project-head h3 {
   font-size: 17px;
   font-weight: 500;
+  transition: color 0.25s var(--ease);
 }
+
+.project-card:hover .project-head h3 { color: var(--accent); }
 
 .project-head .arrow {
   margin-left: auto;
@@ -441,6 +347,8 @@ html.lenis-smooth { scroll-behavior: auto !important; }
   font-size: 11.5px;
   color: var(--text-faint);
 }
+
+.project-card .project-chips { margin-top: 4px; padding-left: 28px; }
 
 /* Tags as a quiet mono line: Python / Machine Learning */
 .project-chips {
@@ -718,12 +626,5 @@ html:has(.project-dialog[open]) { overflow: hidden; }
     animation-duration: 0.01ms !important;
     animation-delay: 0s !important;
     transition-duration: 0.01ms !important;
-  }
-  /* Infinite loops would flicker at 0.01ms, so stop them outright */
-  .pv-rise, .pv-particle, .pv-min-glow { animation: none !important; }
-  .pv-rise { opacity: 0; }
-  .pv-particle {
-    transform: translate(calc(var(--x) * 0.4), calc(var(--y) * 0.4));
-    opacity: 0.8;
   }
 }
